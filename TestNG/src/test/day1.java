@@ -15,7 +15,10 @@ public class day1 {
 	@Test	
 	public void ademo() {
 		System.out.println("bye");
+		System.out.println("post jira1");
+		System.out.println("post jira2");
 	}
+	
 	
 	@DataProvider
 	public Object[][] getData() {
